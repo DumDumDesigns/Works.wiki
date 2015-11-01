@@ -1,3 +1,14 @@
+###brew / brew-cask  
+
+***  
+
+* find available packages - brew-cask search  
+
+
+###top like tools  
+
+***  
+
 ```  
 htop - Undoubtedly the most famous of the top-like tools. It implements some extra options to the "top" command, like colors, ability to scroll horizontally and vertically, and a better interaction with the processes listed.
 
